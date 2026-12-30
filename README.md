@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:238636&height=220&section=header&text=Md.%20Razin%20Shreyas%20Ruman&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=EEE%20Undergraduate%20%7C%20IEEE%20IAS%20Graphics%20Designer%20%7C%20BNCC%20Cadet&descAlignY=58&descSize=16" alt="Animated header banner" />
-</p>
+![Banner](./banner.svg)
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=EEE+Undergraduate+at+Daffodil+International+University;IEEE+IAS+Graphics+Designer;BNCC+Cadet+%7C+Class+Representative;Building+circuits%2C+designs+%26+student+tools" alt="Typing animation" />
