@@ -54,8 +54,12 @@ I'm **Md. Razin Shreyas Ruman**, an Electrical and Electronic Engineering (EEE) 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Hulk1600&show_icons=true&theme=tokyonight&hide_border=true" alt="Hulk1600 GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hulk1600&layout=compact&theme=tokyonight&hide_border=true" alt="Hulk1600 top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hulk1600&theme=tokyonight" alt="Hulk1600 GitHub profile details" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hulk1600&theme=tokyonight" alt="Hulk1600 GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Hulk1600&theme=tokyonight" alt="Hulk1600 most commit language" />
 </p>
 
 <p align="center">
